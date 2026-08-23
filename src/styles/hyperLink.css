@@ -15,7 +15,7 @@
 
 .hyperlink-underline {
   display: block;
-  height: 1.2px;
+  height: 1px;
   margin-top: 2px;
   transform-origin: left;
   transition: transform 0.3s ease;
