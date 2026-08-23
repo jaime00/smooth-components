@@ -16,11 +16,12 @@ npm run format     # Prettier --write on entire project
 npm run preview    # Preview production build
 ```
 
-Pre-commit hook (Husky) runs three checks on staged files before every commit:
+Pre-commit hook (Husky) runs four checks on staged files (excluding `.claude/skills/`) before every commit:
 
 1. Enforces `@/` alias imports — blocks relative imports that go beyond the same directory (e.g., `../`) in `.js/.jsx` files only (not `.ts/.tsx`)
-2. Runs ESLint on staged `.js/.jsx` files only (not `.ts/.tsx`)
-3. Runs Prettier on **all** staged files and re-stages them
+2. Runs `react-doctor` to detect common React issues
+3. Runs ESLint on staged `.js/.jsx` files only (not `.ts/.tsx`)
+4. Runs Prettier on **all** staged files and re-stages them
 
 ## Architecture
 
